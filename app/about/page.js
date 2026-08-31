@@ -10,7 +10,7 @@ export default function About() {
   return (
     <>
       <div>Welcome to About page</div>
-      <Link href="/">Home</Link>
+      <Link href="/">Home Page</Link>
       <Comments />
     </>
   );

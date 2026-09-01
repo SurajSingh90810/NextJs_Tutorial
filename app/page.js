@@ -1,10 +1,10 @@
 import Link from "next/link";
 
-export const metadata={
-    title:"Home"
-}
+export const metadata = {
+  title: "Home",
+};
 
-const Home = ( ) => {
+const Home = () => {
   return (
     <>
       <h1>Welcome to Home</h1>
